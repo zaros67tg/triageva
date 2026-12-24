@@ -1,5 +1,5 @@
 // ============================================================
-//  MEDIQUEUE — MOCK DATABASE GENERATOR
+//  Triageva Healthcare — MOCK DATABASE GENERATOR
 // ============================================================
 
 const DEPARTMENTS = [
@@ -32,7 +32,7 @@ const DOCTORS = DOCTOR_NAMES.map((name, i) => {
     name, specialty: department, department,
     qualification: "MBBS, MD, FRCP",
     experience: 10 + (i % 15),
-    hospital: "MediQueue General Hospital",
+    hospital: "Triageva Healthcare General Hospital",
     rating: +(4.0 + Math.random()).toFixed(1),
     reviewsCount: 100 + Math.floor(Math.random() * 500),
     consultationFee: 500 + Math.floor(Math.random() * 10) * 100,

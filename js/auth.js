@@ -1,5 +1,5 @@
 // ============================================================
-//  MEDIQUEUE — AUTH MODULE
+//  Triageva Healthcare — AUTH MODULE
 // ============================================================
 const AUTH = {
   _getStorage() {

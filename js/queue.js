@@ -1,5 +1,5 @@
 // ============================================================
-//  MEDIQUEUE — IMPROVED QUEUE ENGINE
+//  Triageva Healthcare — IMPROVED QUEUE ENGINE
 // ============================================================
 
 const QUEUE = {

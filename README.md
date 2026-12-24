@@ -1,7 +1,7 @@
 Triageva Healthcare — A web based patient portal and real time clinic queue management system built by Viraj Kadwe.
 
-🏥 MediQueue — Smart Healthcare Queue Management
-Medicine Without The Wait. MediQueue is a high-fidelity 
+🏥 Triageva Healthcare — Smart Healthcare Queue Management
+Medicine Without The Wait. Triageva Healthcare is a high-fidelity 
 healthcare portal designed to eliminate long waiting times in 
 hospitals through real-time queue tracking and AI-driven triage.
 
@@ -34,7 +34,7 @@ Design: Playfair Display (Serif) & Inter (Sans) typography with a Luxury Navy & 
 Clone the repository:
 
 Bash
-git clone https://github.com/zaros67tg/mediqueue.git
+git clone https://github.com/zaros67tg/Triageva Healthcare.git
 Run with Live Server:
 Open index.html using the VS Code Live Server extension or any local web server.
 
