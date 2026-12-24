@@ -1,3 +1,5 @@
+MediQueue — A web based patient portal and real time clinic queue management system built by Viraj Kadwe.
+
 🏥 MediQueue — Smart Healthcare Queue Management
 Medicine Without The Wait. MediQueue is a high-fidelity 
 healthcare portal designed to eliminate long waiting times in 
